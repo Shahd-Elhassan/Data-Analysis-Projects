@@ -41,13 +41,11 @@ Only 9.3% of subscriptions cancelled, so a model that predicts "stays" for every
 | `churn_analysis.ipynb` | Full analysis: code, outputs and conclusions |
 | `report.pdf` | Written report |
 | `effects_chart.png` | Effect of each factor with 95% ranges |
-| `requirements.txt` | Python packages |
-| `subscriptions-churn.csv` | Dataset, kept in the same folder as the notebook |
 
 ## How to run
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy scipy statsmodels scikit-learn matplotlib jupyter
 jupyter notebook churn_analysis.ipynb
 ```
 
