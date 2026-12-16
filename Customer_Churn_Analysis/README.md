@@ -49,8 +49,6 @@ pip install pandas numpy scipy statsmodels scikit-learn matplotlib jupyter
 jupyter notebook churn_analysis.ipynb
 ```
 
-Keep the CSV in the same folder as the notebook, then run **Kernel > Restart & Run All**. The file is UTF-8 with a byte-order mark, so it is read with `encoding="utf-8-sig"`. Column names and category values in the source file are in Arabic; the notebook translates them to English in the first cleaning steps.
-
 ## Limits
 
 - The data is observational, so every result is an association, not a cause.
