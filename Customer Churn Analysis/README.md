@@ -1,4 +1,4 @@
-# Customer Churn Analysis and Interpretation
+# Customer Churn Analysis
 
 Which factors are associated with customers cancelling a subscription, and how large is the effect of each one? This project analyses 2,400 subscriptions, 9.3% of which cancelled, and ends with one actionable recommendation.
 
